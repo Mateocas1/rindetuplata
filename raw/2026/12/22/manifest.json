@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-22",
+  "captured_at": "2026-12-22T20:44:25Z",
+  "sources": [
+    {
+      "name": "bcra-transparencia-plazos-fijos",
+      "url": "https://api.bcra.gob.ar/transparencia/v1.0/PlazosFijos",
+      "status": "ok",
+      "sha256": "adb6e1c22c29edff5a9fe48fe30958e8f4d4ce87da0c5d6b245caade0364e3d4",
+      "bytes": 363889
+    },
+    {
+      "name": "argentinadatos-plazo-fijo",
+      "url": "https://api.argentinadatos.com/v1/finanzas/tasas/plazoFijo",
+      "status": "ok",
+      "sha256": "8031d4154f2112d3068be972d874c5d8b8eb065321c53c5d692a29edd5e41857",
+      "bytes": 32711
+    },
+    {
+      "name": "argentinadatos-rendimientos",
+      "url": "https://api.argentinadatos.com/v1/finanzas/rendimientos",
+      "status": "ok",
+      "sha256": "3c0bcc17f6c76846c56b72fcf9f54e7770fb911ab54bd6ceba8e4bf66a8cc596",
+      "bytes": 7810
+    },
+    {
+      "name": "uala-cuenta-remunerada",
+      "url": "https://www.uala.com.ar/inversiones/cuenta-remunerada",
+      "status": "ok",
+      "sha256": "81ba8f6c9fe2bfc43cf4e26ed1086e23510622f7b158c0b6161ff902df62f045",
+      "bytes": 765
+    }
+  ]
+}
