@@ -1,0 +1,400 @@
+[
+  {
+    "entidad": "nexo",
+    "retiroUsdBancario": false,
+    "rendimientos": [
+      {
+        "moneda": "BTC",
+        "apy": 6,
+        "fecha": "2026-12-28"
+      },
+      {
+        "moneda": "ETH",
+        "apy": 6,
+        "fecha": "2026-12-28"
+      },
+      {
+        "moneda": "USDC",
+        "apy": 10.5,
+        "fecha": "2026-12-28"
+      },
+      {
+        "moneda": "USDT",
+        "apy": 11.5,
+        "fecha": "2026-12-28"
+      },
+      {
+        "moneda": "BNB",
+        "apy": 6.75,
+        "fecha": "2026-12-28"
+      },
+      {
+        "moneda": "DOT",
+        "apy": 15,
+        "fecha": "2026-12-28"
+      },
+      {
+        "moneda": "SOL",
+        "apy": 8,
+        "fecha": "2026-12-28"
+      },
+      {
+        "moneda": "AVAX",
+        "apy": 8,
+        "fecha": "2026-12-28"
+      },
+      {
+        "moneda": "POL",
+        "apy": 6.75,
+        "fecha": "2026-12-28"
+      }
+    ]
+  },
+  {
+    "entidad": "fiwind",
+    "retiroUsdBancario": false,
+    "rendimientos": [
+      {
+        "moneda": "ARS",
+        "apy": 17.7,
+        "fecha": "2026-12-28",
+        "bonusValue": 25,
+        "bonusThreshold": 750000
+      },
+      {
+        "moneda": "BTC",
+        "apy": 0.5,
+        "fecha": "2023-09-25",
+        "bonusValue": 0,
+        "bonusThreshold": null
+      },
+      {
+        "moneda": "ETH",
+        "apy": 0.5,
+        "fecha": "2023-09-25",
+        "bonusValue": 0,
+        "bonusThreshold": null
+      },
+      {
+        "moneda": "USDT",
+        "apy": 4,
+        "fecha": "2026-08-05",
+        "bonusValue": 0,
+        "bonusThreshold": null
+      },
+      {
+        "moneda": "USDC",
+        "apy": 4,
+        "fecha": "2026-08-05",
+        "bonusValue": 0,
+        "bonusThreshold": null
+      },
+      {
+        "moneda": "ADA",
+        "apy": 1,
+        "fecha": "2023-01-24",
+        "bonusValue": 0,
+        "bonusThreshold": null
+      },
+      {
+        "moneda": "DOT",
+        "apy": 2,
+        "fecha": "2023-09-25",
+        "bonusValue": 0,
+        "bonusThreshold": null
+      },
+      {
+        "moneda": "POL",
+        "apy": 2,
+        "fecha": "2023-09-25",
+        "bonusValue": 0,
+        "bonusThreshold": null
+      }
+    ]
+  },
+  {
+    "entidad": "letsbit",
+    "retiroUsdBancario": false,
+    "rendimientos": [
+      {
+        "moneda": "ARS",
+        "apy": 21.38,
+        "fecha": "2026-12-28"
+      },
+      {
+        "moneda": "USD",
+        "apy": 1.26,
+        "fecha": "2026-12-28"
+      },
+      {
+        "moneda": "USDT",
+        "apy": 1.26,
+        "fecha": "2026-12-28"
+      },
+      {
+        "moneda": "USDC",
+        "apy": 1.26,
+        "fecha": "2026-12-28"
+      }
+    ]
+  },
+  {
+    "entidad": "belo",
+    "retiroUsdBancario": false,
+    "rendimientos": [
+      {
+        "moneda": "USDC",
+        "apy": 2.3221486706653036,
+        "fecha": "2026-12-28"
+      },
+      {
+        "moneda": "ARGT",
+        "apy": 19.00148502759548,
+        "fecha": "2026-12-28"
+      },
+      {
+        "moneda": "BOLT",
+        "apy": 2.5002279475024096,
+        "fecha": "2026-12-28"
+      },
+      {
+        "moneda": "PERT",
+        "apy": 2.500440694923664,
+        "fecha": "2026-12-28"
+      },
+      {
+        "moneda": "MEXT",
+        "apy": 4.5003264659663476,
+        "fecha": "2026-12-28"
+      },
+      {
+        "moneda": "ETH",
+        "apy": 2.770355490651563,
+        "fecha": "2026-12-28"
+      },
+      {
+        "moneda": "CHLT",
+        "apy": 2.5003391711342124,
+        "fecha": "2026-12-28"
+      },
+      {
+        "moneda": "USDT",
+        "apy": 10,
+        "fecha": "2026-12-28"
+      },
+      {
+        "moneda": "COLT",
+        "apy": 15.116907897634729,
+        "fecha": "2026-12-28"
+      },
+      {
+        "moneda": "BRAT",
+        "apy": 12.052954548384077,
+        "fecha": "2026-12-28"
+      },
+      {
+        "moneda": "SOL",
+        "apy": 4.006825220954166,
+        "fecha": "2026-12-28"
+      },
+      {
+        "moneda": "BTC",
+        "apy": 0.1,
+        "fecha": "2026-12-28"
+      },
+      {
+        "moneda": "USD",
+        "apy": 0,
+        "fecha": "2026-12-28"
+      },
+      {
+        "moneda": "BRL",
+        "apy": 0,
+        "fecha": "2026-12-28"
+      },
+      {
+        "moneda": "USD_AR",
+        "apy": 0,
+        "fecha": "2026-12-28"
+      },
+      {
+        "moneda": "BOB",
+        "apy": 0,
+        "fecha": "2026-12-28"
+      },
+      {
+        "moneda": "PEN",
+        "apy": 0,
+        "fecha": "2026-12-28"
+      },
+      {
+        "moneda": "MXN",
+        "apy": 0,
+        "fecha": "2026-12-28"
+      },
+      {
+        "moneda": "CLP",
+        "apy": 0,
+        "fecha": "2026-12-28"
+      },
+      {
+        "moneda": "COP",
+        "apy": 0,
+        "fecha": "2026-12-28"
+      },
+      {
+        "moneda": "XAUT",
+        "apy": 0,
+        "fecha": "2026-12-28"
+      },
+      {
+        "moneda": "EUR",
+        "apy": 0,
+        "fecha": "2026-12-28"
+      },
+      {
+        "moneda": "GBP",
+        "apy": 0,
+        "fecha": "2026-12-28"
+      }
+    ]
+  },
+  {
+    "entidad": "lemoncash",
+    "retiroUsdBancario": false,
+    "rendimientos": [
+      {
+        "moneda": "USDT",
+        "apy": 1.79,
+        "fecha": "2026-12-28"
+      }
+    ]
+  },
+  {
+    "entidad": "ripio",
+    "retiroUsdBancario": false,
+    "rendimientos": []
+  },
+  {
+    "entidad": "satoshitango",
+    "retiroUsdBancario": false,
+    "rendimientos": [
+      {
+        "moneda": "USDC",
+        "apy": 5,
+        "fecha": "2026-12-28"
+      },
+      {
+        "moneda": "ETH",
+        "apy": 1,
+        "fecha": "2026-12-28"
+      },
+      {
+        "moneda": "USDT",
+        "apy": 0.5,
+        "fecha": "2026-12-28"
+      },
+      {
+        "moneda": "SOL",
+        "apy": 4.15,
+        "fecha": "2026-12-28"
+      }
+    ]
+  },
+  {
+    "entidad": "lucamoney",
+    "retiroUsdBancario": false,
+    "rendimientos": [
+      {
+        "moneda": "USDC",
+        "apy": 4.95,
+        "fecha": "2026-12-28"
+      }
+    ]
+  },
+  {
+    "entidad": "decrypto",
+    "retiroUsdBancario": false,
+    "rendimientos": [
+      {
+        "moneda": "BTC",
+        "apy": 2.5,
+        "fecha": "2026-12-28"
+      },
+      {
+        "moneda": "ETH",
+        "apy": 3,
+        "fecha": "2026-12-28"
+      },
+      {
+        "moneda": "USDT",
+        "apy": 6.75,
+        "fecha": "2026-12-28"
+      }
+    ]
+  },
+  {
+    "entidad": "vesseo",
+    "retiroUsdBancario": false,
+    "rendimientos": [
+      {
+        "moneda": "USDC",
+        "apy": 0.0006500020713895438,
+        "fecha": "2026-12-28"
+      }
+    ]
+  },
+  {
+    "entidad": "lunefi",
+    "retiroUsdBancario": false,
+    "rendimientos": [
+      {
+        "moneda": "USDT",
+        "apy": 18,
+        "fecha": "2026-12-28"
+      },
+      {
+        "moneda": "USDC",
+        "apy": 18,
+        "fecha": "2026-12-28"
+      },
+      {
+        "moneda": "ETH",
+        "apy": 14,
+        "fecha": "2026-12-28"
+      },
+      {
+        "moneda": "BTC",
+        "apy": 14,
+        "fecha": "2026-12-28"
+      }
+    ]
+  },
+  {
+    "entidad": "berry",
+    "retiroUsdBancario": false,
+    "rendimientos": [
+      {
+        "moneda": "USDC",
+        "apy": 7,
+        "fecha": "2026-12-28"
+      }
+    ]
+  },
+  {
+    "entidad": "prex",
+    "retiroUsdBancario": false,
+    "rendimientos": [
+      {
+        "moneda": "USD",
+        "apy": 2,
+        "fecha": "2026-12-28"
+      }
+    ]
+  },
+  {
+    "entidad": "youhodler",
+    "retiroUsdBancario": false,
+    "rendimientos": []
+  }
+]
